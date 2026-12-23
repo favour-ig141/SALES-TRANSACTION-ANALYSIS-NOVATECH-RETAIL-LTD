@@ -1,135 +1,128 @@
-# NovaTech Retail Ltd – Sales Transaction Analysis
+# NovaTech Retail Ltd. — Sales Transaction Analysis
 
 ## Project Overview
 
-This project analyzes retail sales transactions for NovaTech Retail Ltd to evaluate sales performance, profitability, discount strategies, and sales representative productivity.
+This project analyses retail sales transactions for NovaTech Retail Ltd. using Power BI, Excel and DAX.
 
-The goal of the analysis is to help management understand revenue drivers, identify high-performing products, assess the impact of discounts on profitability, and monitor sales performance across different locations.
+The objective is to evaluate sales performance, product profitability, discount patterns, sales-representative contributions and revenue trends.
 
-The analysis was conducted using **Power BI** to transform raw sales transaction data into an interactive dashboard.
-
----
+The analysis is designed to help management understand commercial performance and identify areas that may require further investigation.
 
 ## Business Problem
 
-Retail companies must constantly monitor sales performance to maintain profitability and optimize their pricing strategies.
+Retail businesses need visibility into revenue, profitability, sales performance and discount activity to make informed commercial decisions.
 
-This analysis addresses key operational and strategic questions including:
+This project addresses the following questions:
 
-- Which products generate the most profit?
-- Which sales representatives drive the most revenue?
-- How do discounts affect overall profitability?
-- What are the monthly revenue trends?
-- Which regions generate the highest sales?
-
----
-
-## Business Questions Answered
-
-1. What is the **total revenue generated** by NovaTech Retail?
-2. What is the **total profit and overall profit margin**?
-3. Which **products generate the highest profit**?
-4. Which **sales representatives drive the most revenue**?
-5. How do **discount levels affect profit**?
-6. What is the **monthly revenue trend** across the year?
-7. Which **locations contribute most to sales performance**?
-
----
+- How much revenue and profit does the business generate?
+- Which products contribute most to profitability?
+- Which sales representatives generate the most revenue?
+- How are discounts distributed across sales activity?
+- How does revenue change over time?
+- Which locations contribute most to sales?
 
 ## Dataset Description
 
-The dataset contains retail sales transaction records including product details, pricing, discounts, and sales representative information.
-
-Key columns include:
+The project documentation describes a retail transaction dataset containing fields including:
 
 - Transaction ID
 - Product Name
 - Sales Representative
 - City / Location
-- Unit Sold
+- Units Sold
 - Revenue
 - Profit
 - Discount
 - Date of Sale
 - Product Category
 
----
+The underlying transaction dataset is not currently included in the public repository.
 
-## Data Preparation
+## Tools and Technologies
 
-Data cleaning and transformation steps included:
+- Microsoft Power BI
+- Microsoft Excel
+- DAX (Data Analysis Expressions)
 
-- Removing incomplete records
-- Standardizing product and sales representative names
-- Formatting date fields for time-series analysis
-- Creating calculated measures such as:
-  - Total Revenue
-  - Total Profit
-  - Profit Margin %
-  - Net Revenue
-  - Average Discount
+## Data Preparation and Analysis
 
----
+The documented preparation process included:
 
-## Key Metrics (KPIs)
+- Removing incomplete records.
+- Standardising product and sales-representative names.
+- Formatting date fields for time-based analysis.
+- Creating measures for total revenue, total profit, profit margin, net revenue and average discount.
+- Examining product, location and sales-representative performance.
 
-- **Total Revenue:** $953.36K
-- **Total Profit:** $285.57K
-- **Units Sold:** 1,466
-- **Average Discount:** $5.61
-- **Profit Margin:** 30%
+## Key Performance Indicators
 
----
+The existing dashboard documentation reports:
 
-## Dashboard Insights
+| KPI | Reported value |
+|---|---:|
+| Total revenue | $953.36K |
+| Total profit | $285.57K |
+| Units sold | 1,466 |
+| Average discount | $5.61 |
+| Profit margin | Approximately 30% |
+
+**Metric note:** The monetary figures use the dollar notation in the existing dashboard. The precise calculation basis for the average discount should be confirmed against the original DAX measure.
+
+## Key Findings
 
 ### 1. Product Profitability
-The **Monitor product line contributes approximately 25% of total profit**, making it the most profitable product category.
 
-This indicates strong market demand for display hardware.
+The Monitor product line was reported to contribute approximately 25% of total profit.
+
+This makes it the leading product line by reported profit contribution in the analysis.
 
 ### 2. Sales Representative Performance
-Sales rep **Kenny generates the highest net revenue**, contributing roughly **45% of total revenue**, indicating strong sales performance.
 
-### 3. Discount Strategy
-Sales rep **Tunde offers the highest average discount but produces the lowest revenue**, suggesting that excessive discounting may reduce profitability.
+Kenny was reported as the highest net-revenue-generating sales representative, contributing approximately 45% of total revenue.
 
-### 4. Revenue Trend
-Revenue fluctuates throughout the year, with a **notable drop in August**.
+### 3. Discount Patterns
 
-This could indicate seasonal demand patterns or reduced sales activity.
+Tunde was reported to have the highest average discount while generating the lowest revenue among the compared sales representatives.
 
-### 5. Discount Impact on Profit
-The analysis shows **diminishing returns on profit as discounts increase**, suggesting that maintaining lower discount levels may improve profitability.
+This is an observed relationship in the dataset. It does not independently establish that higher discounts caused lower revenue or profitability.
 
----
+### 4. Revenue Trends
 
-## Tools Used
+The dashboard reports fluctuations in revenue throughout the year, including a notable decline in August.
 
-- Power BI
-- Excel
-- DAX
+Further investigation would be required to establish the cause of the decline.
 
----
+### 5. Discount and Profitability Analysis
 
-## Business Impact
+The existing analysis reports diminishing profit returns at higher discount levels.
 
-This analysis helps NovaTech Retail:
+This suggests that discount policies may warrant further review, but other factors could also influence profitability.
 
-- Identify top-performing products
-- Evaluate the effectiveness of discount strategies
-- Monitor sales team performance
-- Track revenue trends over time
-- Optimize pricing and sales strategies
----
+## Management Recommendations
+
+Based on the reported findings, management could:
+
+- Review product-level profitability.
+- Evaluate sales-representative performance using both revenue and profit measures.
+- Examine discount policies alongside profit margins.
+- Investigate the August revenue decline.
+- Compare location-level performance before reallocating sales resources.
+- Review the relationship between discount levels, sales volume and profitability.
+
 ## Dashboard Preview
 
-![Dashboard](Novatechdashboardshort.png)
----
-## Author
+![NovaTech Retail Sales Dashboard](Novatechdashboardshort.png)
 
-**Favour Arigbo**  
-Data Analytics Portfolio Project
+## Limitations
 
+- The underlying transaction dataset is not currently included in the public repository.
+- The Power BI report file is not currently included in the public repository.
+- The findings are based on the existing dashboard documentation and have not been independently recalculated from source transactions.
+- The exact definition of average discount should be confirmed.
+- Observed relationships between discounts and profitability do not establish causation.
+- The monetary currency and scale should be confirmed against the source data.
+- The recommendations have not been validated through implemented business interventions.
 
+## Project Outcome
 
+This project demonstrates the use of Power BI, Excel and DAX to analyse retail sales performance, product profitability, discount patterns and commercial trends for management reporting.
